@@ -1,0 +1,1 @@
+{"name":"clawshield","version":"0.1.0","description":"Security scanner for OpenClaw/Clawdbot","type":"module","main":"src/scanner.js","bin":{"clawshield":"./bin/clawshield.js"},"scripts":{"test":"node test/scanner.test.js","scan":"node bin/clawshield.js scan"},"license":"MIT","dependencies":{"chalk":"^5.3.0","commander":"^12.1.0"}}
